@@ -4,6 +4,21 @@ Smart Library App is a cross-platform mobile application built using Flutter �
 
 This app provides a simple and user-friendly digital solution where users can 🔍 discover books, ✅ check real-time availability, 📌 reserve books, and 📊 track borrowing status directly from their mobile devices.
 
+## ✨ **New Features: Smart Wallet + Fine System**
+
+💰 **Digital Wallet**: Users maintain wallet balances for security deposits
+⚖️ **Fine Management**: Automatic fine calculation for overdue books ($10/day)
+🔔 **Smart Reminders**: Intelligent due date notifications and warnings
+📊 **Transaction History**: Complete audit trail of all wallet transactions
+🔄 **Deposit System**: $50 security deposit required for borrowing, refunded on return
+
+**Key Features:**
+- Secure borrowing with financial accountability
+- Automated fine calculation and payment
+- Real-time balance tracking
+- Comprehensive transaction history
+- Smart reminder system for due dates
+
 The project uses Flutter 🦋 for building responsive UI, Dart 💻 as the programming language, and Firebase 🔥 for authentication and real-time data management. It is developed as part of Kalvium – Simulated Work Sprint #2 🚀, focusing on modern mobile app architecture and seamless backend integration.
 
 
@@ -72,17 +87,30 @@ How this supports modular design:
 
 Reasoning: these conventions match community conventions and keep files discoverable.
 
-## 4) Run & verify the included Welcome screen
+## 🚀 **Quick Start**
 
-1. Ensure you are in the project root.
-2. Run:
+### Development Mode (Recommended for Testing)
+The app is currently configured for development mode with mock data:
+- No Firebase project required
+- All wallet and borrowing features work seamlessly
+- Perfect for development and demonstration
 
 ```bash
 flutter pub get
 flutter run
 ```
 
-3. The app will start and show a Welcome screen with an AppBar, title text, a book icon, and a button that toggles text/color state.
+### Production Mode Setup
+For production deployment with real Firebase:
+
+1. **Create Firebase Project** at [Firebase Console](https://console.firebase.google.com/)
+2. **Enable Firestore Database**
+3. **Update Configuration**:
+   - Replace mock config in `lib/firebase_options.dart`
+   - Set `_isDevelopment = false` in `lib/services/wallet_service.dart`
+4. **Set Security Rules** (see FIREBASE_SETUP.md)
+
+See [FIREBASE_SETUP.md](FIREBASE_SETUP.md) for detailed production setup instructions.
 
 ## Files to look at
 
